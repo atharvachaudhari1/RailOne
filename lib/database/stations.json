@@ -1,0 +1,22 @@
+[
+  { "id": 1, "name": "Mumbai Central" },
+  { "id": 2, "name": "Dadar" },
+  { "id": 3, "name": "Bandra" },
+  { "id": 4, "name": "Andheri" },
+  { "id": 5, "name": "Borivali" },
+  { "id": 6, "name": "Vasai Road" },
+  { "id": 7, "name": "Virar" },
+  { "id": 8, "name": "Thane" },
+  { "id": 9, "name": "Kalyan Junction" },
+  { "id": 10, "name": "Lokmanya Tilak Terminus" },
+  { "id": 11, "name": "Chhatrapati Shivaji Terminus" },
+  { "id": 12, "name": "Churchgate" },
+  { "id": 13, "name": "Marine Lines" },
+  { "id": 14, "name": "Charni Road" },
+  { "id": 15, "name": "Grant Road" },
+  { "id": 16, "name": "Masjid" },
+  { "id": 17, "name": "Reay Road" },
+  { "id": 18, "name": "Cotton Green" },
+  { "id": 19, "name": "Dockyard Road" },
+  { "id": 20, "name": "Sewri" }
+]
